@@ -1,0 +1,12 @@
+# Log files
+logs/
+*.log
+
+# YouTube cookies (never commit!)
+www.youtube.com_cookies.txt
+*.cookies.txt
+cookies.txt
+
+# Python cache
+__pycache__/
+*.pyc
